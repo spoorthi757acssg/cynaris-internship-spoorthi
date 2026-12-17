@@ -1,0 +1,5 @@
+sale_id,product_name,category,city,quantity,unit_price,payment_mode,customer_email
+1,Laptop,Electronics,Bangalore,2,55000.0,UPI,a@gmail.com
+3,Keyboard,Accessories,Bangalore,3,1200.0,Card,
+6,Headphones,Accessories,Bangalore,4,2000.0,Cash,
+9,Printer,Electronics,Bangalore,1,15000.0,Card,g@gmail.com
