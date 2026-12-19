@@ -48,6 +48,15 @@ FROM Sales
 GROUP BY Category
 ORDER BY total_sales DESC;
 
+-- Query 9: Calculate total sales by month
+SELECT
+    SUBSTR("Order Date", 7, 4) || '-' ||
+    SUBSTR("Order Date", 4, 2) AS order_month,
+    SUM(Sales) AS monthly_sales
+FROM Sales
+GROUP BY order_month
+ORDER BY order_month;
+
 -- Window Function: Regional sales and overall sales
 SELECT
     Region,
